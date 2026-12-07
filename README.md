@@ -8,7 +8,7 @@
 
 Одностраничный лендинг-витрина для канала «Москва за МКАД» в мессенджере MAX: готовые маршруты выходного дня из Москвы без машины. Сергиев Посад, Коломна, Звенигород, расписание электричек и новый маршрут каждую среду в 10:00.
 
-[shalim-andrej.github.io/mkad-landing-new](https://shalim-andrej.github.io/mkad-landing-new/) · 📲 **[Канал в MAX](https://max.ru/id591002056026_biz2)**
+[shalim-andrej.github.io/mkad-landing-new](https://shalim-andrej.github.io/mkad-landing-new/) · 📲 **[Канал в MAX](https://max.ru/u/f9LHodD0cOL-UfrTsNUzC_z68r0fqBMHdlN1bYIq5WIQJ3jV0DtfmFPuHyM)**
 
 > Лендинг сделан для портфолио как витрина реального канала. Направления и ритм публикаций — факты канала, фотографии — нейровизуализации.
 
